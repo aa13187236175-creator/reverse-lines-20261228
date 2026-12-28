@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/aa13187236175-creator/reverse-lines-20261228/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=reverse-lines-20261228)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9?utm_source=github&utm_medium=readme&utm_campaign=reverse-lines-20261228)
 
 A make.fun byte-golf entry: `main.ts` (99 bytes) reads all of stdin as
-UTF-8 and writes every line with its code points reversed, keeping line
-order and the exact trailing-newline structure. Standard library only.
+UTF-8 and outputs each line with its characters reversed, preserving the
+original line order and exact trailing-newline structure. Standard library only.
 
 ## Run
 
